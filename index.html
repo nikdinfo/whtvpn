@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function (m, e, t, r, i, k, a) {
+            m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+            m[i].l = 1 * new Date();
+            for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+            k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+        })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=105170937', 'ym');
+
+        ym(105170937, 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce: true, trackLinks: true });
+    </script>
+    <noscript>
+        <div><img src="https://mc.yandex.ru/watch/105170937" style="position:absolute; left:-9999px;" alt="" /></div>
+    </noscript>
+    <!-- /Yandex.Metrika counter -->
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VPN для белого списка и доступа к интернету без ограничений – WHTVPN</title>
+    <meta name="description"
+        content="Рабочий ВПН для белого списка без ограничений по скорости. Доступ к ресурсам круглосуточно. Безопасный VPN с Happ приложением и ключами для белого списка. Попробовать за 10 рублей.">
+    <meta name="keywords"
+        content="впн для обхода белого списка, впн с белым списком, vpn обход белого списка, впн белые списки скачать, vpn с белым списком, ключ впн белый список, впн который обходит белый список, белые списки интернета впн, впн белый список happ">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #09090b;
+            --text-primary: #ffffff;
+            --text-secondary: #a1a1aa;
+            --accent-color: #c4f200;
+            --accent-hover: #b3db00;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --card-border: rgba(255, 255, 255, 0.08);
+            --gradient-accent: linear-gradient(135deg, #c4f200 0%, #10b981 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Utils */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .text-accent {
+            color: var(--accent-color);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 32px;
+            background-color: var(--accent-color);
+            color: #000;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(196, 242, 0, 0.2);
+            text-align: center;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            background-color: var(--accent-hover);
+            box-shadow: 0 6px 25px rgba(196, 242, 0, 0.4);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--card-border);
+            box-shadow: none;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--card-bg);
+            border-color: var(--accent-color);
+            box-shadow: none;
+            color: var(--accent-color);
+        }
+
+        h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        p.section-subtitle {
+            text-align: center;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto 50px;
+            font-size: 18px;
+        }
+
+        section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        /* Glassmorphism Card */
+        .glass-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 40px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(196, 242, 0, 0.3);
+        }
+
+        /* Navbar */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(9, 9, 11, 0.8);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            text-decoration: none;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        .nav-actions .btn {
+            padding: 10px 20px;
+            font-size: 14px;
+        }
+
+        /* Hero Section */
+        #hero {
+            padding: 180px 0 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #hero::before {
+            content: "";
+            position: absolute;
+            top: -20%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(196, 242, 0, 0.15) 0%, rgba(9, 9, 11, 0) 70%);
+            z-index: -1;
+        }
+
+        .hero-title {
+            font-size: 56px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            background: linear-gradient(180deg, #FFFFFF 0%, #A1A1AA 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            max-width: 900px;
+            margin-inline: auto;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        /* Features */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(196, 242, 0, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-color);
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .feature-item h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .feature-item p {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        .feature-list {
+            margin-top: 15px;
+            list-style: none;
+        }
+
+        .feature-list li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 10px;
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        .feature-list li::before {
+            content: "✓";
+            color: var(--accent-color);
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-weight: bold;
+        }
+
+        /* Steps */
+        .steps-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .step-card {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            padding: 30px;
+        }
+
+        .step-number {
+            font-size: 40px;
+            font-weight: 800;
+            color: transparent;
+            -webkit-text-stroke: 1px var(--accent-color);
+            min-width: 50px;
+        }
+
+        .step-content h3 {
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .step-content p {
+            color: var(--text-secondary);
+        }
+
+        /* Promo CTA */
+        .promo-banner {
+            background: var(--gradient-accent);
+            border-radius: 20px;
+            padding: 60px;
+            text-align: center;
+            color: #000;
+        }
+
+        .promo-banner h2 {
+            color: #000;
+            margin-bottom: 15px;
+        }
+
+        .promo-banner p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .promo-banner .btn {
+            background: #000;
+            color: var(--accent-color);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .promo-banner .btn:hover {
+            background: #1a1a1a;
+            color: #fff;
+        }
+
+        /* Pricing */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .pricing-card {
+            text-align: center;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pricing-popular {
+            border-color: var(--accent-color);
+            box-shadow: 0 10px 30px rgba(196, 242, 0, 0.05);
+        }
+
+        .badge-popular {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--accent-color);
+            color: #000;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .badge-discount {
+            background: rgba(196, 242, 0, 0.1);
+            color: var(--accent-color);
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: 10px;
+            display: inline-block;
+        }
+
+        .pricing-period {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .pricing-price {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        .pricing-price span {
+            font-size: 16px;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .pricing-total {
+            color: var(--text-secondary);
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .pricing-card .btn {
+            width: 100%;
+            margin-top: auto;
+        }
+
+        /* Platforms */
+        .platforms-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .platform-btn {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 24px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-size: 16px;
+        }
+
+        .platform-btn:hover {
+            border-color: var(--accent-color);
+            background: rgba(196, 242, 0, 0.05);
+            transform: translateY(-2px);
+        }
+
+        .platform-icon {
+            width: 24px;
+            height: 24px;
+            fill: var(--text-primary);
+        }
+
+        .platform-btn:hover .platform-icon {
+            fill: var(--accent-color);
+        }
+
+        /* Guarantees */
+        .guarantee-block {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .shield-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        /* Reviews */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card .stars {
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .review-text {
+            color: var(--text-secondary);
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .review-author {
+            font-weight: 600;
+        }
+
+        /* FAQ */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .faq-item {
+            cursor: pointer;
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .faq-answer {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--card-border);
+            padding: 40px 0;
+            text-align: center;
+            color: var(--text-secondary);
+        }
+
+        .footer-logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .footer-logo span {
+            color: var(--accent-color);
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 36px;
+            }
+
+            .hero-subtitle {
+                font-size: 16px;
+            }
+
+            .navbar {
+                flex-direction: column;
+                height: auto;
+                padding: 20px 0;
+                gap: 15px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            #hero {
+                padding: 150px 0 60px;
+            }
+
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .platforms-grid {
+                flex-direction: column;
+            }
+
+            .platform-btn {
+                justify-content: center;
+            }
+        }
+
+        /* Utility overrides for SVG icons to save space */
+        .svg-icon {
+            width: 32px;
+            height: 32px;
+            fill: currentColor;
+        }
+
+        /* Animated Map */
+        #connection-map {
+            padding: 80px 0;
+            background: rgba(255, 255, 255, 0.01);
+            border-top: 1px solid var(--card-border);
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .map-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 1000px;
+            height: 500px;
+            margin: 40px auto 0;
+        }
+
+        .world-map-bg {
+            position: absolute;
+            inset: 0;
+            background: var(--text-primary);
+            -webkit-mask-image: url('https://upload.wikimedia.org/wikipedia/commons/e/ec/World_map_blank_without_borders.svg');
+            -webkit-mask-repeat: no-repeat;
+            -webkit-mask-position: center;
+            -webkit-mask-size: contain;
+            mask-image: url('https://upload.wikimedia.org/wikipedia/commons/e/ec/World_map_blank_without_borders.svg');
+            mask-repeat: no-repeat;
+            mask-position: center;
+            mask-size: contain;
+            opacity: 0.08;
+        }
+
+        .map-node {
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            background: var(--accent-color);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 0 15px var(--accent-color);
+            cursor: pointer;
+            z-index: 10;
+        }
+
+        .map-node:hover {
+            z-index: 20;
+        }
+
+        .pulse {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            height: 100%;
+            background: var(--accent-color);
+            border-radius: 50%;
+            animation: pulse-animation 2.5s infinite ease-out;
+            z-index: -1;
+        }
+
+        .map-node:nth-child(2) .pulse {
+            animation-delay: 0.5s;
+        }
+
+        .map-node:nth-child(3) .pulse {
+            animation-delay: 1.2s;
+        }
+
+        .map-node:nth-child(4) .pulse {
+            animation-delay: 1.8s;
+        }
+
+        .map-node:nth-child(5) .pulse {
+            animation-delay: 0.2s;
+        }
+
+        .map-node:nth-child(6) .pulse {
+            animation-delay: 2.1s;
+        }
+
+        @keyframes pulse-animation {
+            0% {
+                width: 100%;
+                height: 100%;
+                opacity: 0.8;
+            }
+
+            100% {
+                width: 500%;
+                height: 500%;
+                opacity: 0;
+            }
+        }
+
+        .node-label {
+            position: absolute;
+            top: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(9, 9, 11, 0.95);
+            border: 1px solid var(--card-border);
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-primary);
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+            pointer-events: none;
+        }
+
+        .map-node:hover .node-label {
+            opacity: 1;
+            visibility: visible;
+            top: -45px;
+        }
+
+        @media (max-width: 768px) {
+            .map-wrapper {
+                height: 300px;
+            }
+
+            .map-node {
+                width: 10px;
+                height: 10px;
+            }
+
+            #connection-map {
+                padding: 40px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">WHT<span>VPN</span></a>
+            <ul class="nav-links">
+                <li><a href="#features">Преимущества</a></li>
+                <li><a href="#how-to">Как начать</a></li>
+                <li><a href="#pricing">Тарифы</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="btn">Получить ключ</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Block 1: Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <h1 class="hero-title">VPN для обхода белого списка без ограничений</h1>
+            <p class="hero-subtitle">Если вы ищете впн для обхода белого списка — без возни с настройками.<br>Получаете
+                ключ — сразу подключаетесь. Честный пробный период: 3 дня за 10 рублей.</p>
+            <div class="hero-cta">
+                <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="btn">Попробовать за 10 ₽</a>
+                <a href="#how-to" class="btn btn-outline">Инструкция по подключению</a>
+            </div>
+            <p style="margin-top: 20px; font-size: 14px; color: var(--text-secondary);">Доступ только напрямую — никаких
+                посредников и случайных копий.</p>
+        </div>
+    </section>
+
+    <!-- Block Map: Interactive Connections -->
+    <section id="connection-map">
+        <div class="container">
+            <h2>Глобальная сеть серверов для белого списка</h2>
+            <p class="section-subtitle">Стабильное соединение без перебоев. Подключайтесь к оптимизированным серверам,
+                которые остаются невидимыми для блокировок.</p>
+
+            <div class="map-wrapper">
+                <div class="world-map-bg"></div>
+
+                <div class="map-node" style="top: 28%; left: 51%;">
+                    <div class="pulse"></div>
+                    <span class="node-label">Нидерланды (Амстердам)</span>
+                </div>
+                <div class="map-node" style="top: 29%; left: 52.5%;">
+                    <div class="pulse"></div>
+                    <span class="node-label">Германия (Франкфурт)</span>
+                </div>
+                <div class="map-node" style="top: 27%; left: 49%;">
+                    <div class="pulse"></div>
+                    <span class="node-label">Великобритания (Лондон)</span>
+                </div>
+                <div class="map-node" style="top: 21%; left: 54.5%;">
+                    <div class="pulse"></div>
+                    <span class="node-label">Швеция (Стокгольм)</span>
+                </div>
+                <div class="map-node" style="top: 35%; left: 26%;">
+                    <div class="pulse"></div>
+                    <span class="node-label">США (Нью-Йорк)</span>
+                </div>
+                <div class="map-node" style="top: 60%; left: 77%;">
+                    <div class="pulse"></div>
+                    <span class="node-label">Сингапур</span>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="btn">Получить доступ ко всем серверам</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 2: Features -->
+    <section id="features">
+        <div class="container">
+            <h2>Особенности VPN для белого списка</h2>
+            <p class="section-subtitle">Сервис подходит для личного использования, удалённой работы и ежедневного
+                доступа к нужным ресурсам.</p>
+
+            <div class="features-grid">
+                <div class="glass-card feature-item">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Адаптация для России</h3>
+                    <p>Многие приходят с запросом «белый список VPN скачать» или «ключ VPN белые списки». У нас именно
+                        такой формат: легальный сервис с понятным статусом, работающий при белых списках. Нет в Play
+                        Market — доступ напрямую.</p>
+                </div>
+
+                <div class="glass-card feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Функции и возможности</h3>
+                    <p>VPN с белым списком, который рассчитан на каждый день — без лишних настроек и сбоев. Просто
+                        работает.</p>
+                    <ul class="feature-list">
+                        <li>Стабильное соединение без перебоев</li>
+                        <li>Быстрый старт по ключу (через Happ)</li>
+                        <li>Прозрачные условия без "сюрпризов"</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card feature-item">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Безопасность</h3>
+                    <p>Защита — основа. Защищённый канал передачи данных. Платная модель поддерживает инфраструктуру. Мы
+                        не зарабатываем на данных, мы живём за счёт подписки. Никаких серых схем.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 3: Instruction -->
+    <section id="how-to" style="background-color: rgba(255,255,255,0.01);">
+        <div class="container">
+            <h2>Как получить ключ для Happ</h2>
+            <p class="section-subtitle">Те, кто ищет «обход белого списка Happ VPN» или «ключ VPN белый список», найдут
+                здесь быстрый доступ к рабочему сервису без лишних шагов.</p>
+
+            <div class="steps-container">
+                <div class="glass-card step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Выбираете пробный или основной тариф</h3>
+                        <p>Для первого раза удобнее начать с пробного доступа — проверите качество за 10 рублей.</p>
+                    </div>
+                </div>
+                <div class="glass-card step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Оплачиваете</h3>
+                        <p>Никаких автоматических списаний без вашего согласия. Всё предельно прозрачно.</p>
+                    </div>
+                </div>
+                <div class="glass-card step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Получаете ключ для Happ</h3>
+                        <p>Вы получаете уникальный ключ сразу после оплаты. Никаких архивов из непонятных источников.
+                        </p>
+                    </div>
+                </div>
+                <div class="glass-card step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Подключаете VPN и начинаете работу</h3>
+                        <p>Вводите приватный ключ в клиенте Happ и наслаждаетесь интернетом без ограничений.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="btn">Начать работу</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platforms -->
+    <section id="platforms">
+        <div class="container">
+            <h2>Поддерживаемые платформы</h2>
+            <p class="section-subtitle">Один ключ работает на любом устройстве. Скачайте нужное приложение и вставьте
+                ключ.</p>
+
+            <div class="platforms-grid">
+                <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="platform-btn">
+                    <svg class="platform-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M17.523 15.3414c-.0129-3.2107 2.6178-4.757 2.736-4.8327-1.4988-2.1932-3.8213-2.4923-4.6617-2.535-1.9324-.1955-3.771 1.1352-4.7523 1.1352-.9813 0-2.5085-1.109-4.1082-1.0772-2.074.0326-3.9877 1.2053-5.0568 3.0644-2.1643 3.7533-.5536 9.313 1.5516 12.356 1.0318 1.4883 2.247 3.1601 3.864 3.0974 1.5544-.063 2.1465-1.0028 4.0264-1.0028 1.8687 0 2.4165.9867 4.043 1.0182 1.673-.016 2.7228-1.5037 3.7431-2.9917 1.1788-1.7214 1.6666-3.3934 1.6934-3.486-.036-.015-3.2646-1.2504-3.279-4.7457zm-2.8872-6.5362c.8542-1.0336 1.428-2.4705 1.272-3.9052-1.2372.0494-2.7237.8222-3.6062 1.848-.7052.813-1.3934 2.274-1.2173 3.6844 1.3813.1072 2.7027-.5884 3.5515-1.6272z" />
+                    </svg>
+                    Apple iPhone
+                </a>
+                <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="platform-btn">
+                    <svg class="platform-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M17.523 15.3414c-.0129-3.2107 2.6178-4.757 2.736-4.8327-1.4988-2.1932-3.8213-2.4923-4.6617-2.535-1.9324-.1955-3.771 1.1352-4.7523 1.1352-.9813 0-2.5085-1.109-4.1082-1.0772-2.074.0326-3.9877 1.2053-5.0568 3.0644-2.1643 3.7533-.5536 9.313 1.5516 12.356 1.0318 1.4883 2.247 3.1601 3.864 3.0974 1.5544-.063 2.1465-1.0028 4.0264-1.0028 1.8687 0 2.4165.9867 4.043 1.0182 1.673-.016 2.7228-1.5037 3.7431-2.9917 1.1788-1.7214 1.6666-3.3934 1.6934-3.486-.036-.015-3.2646-1.2504-3.279-4.7457zm-2.8872-6.5362c.8542-1.0336 1.428-2.4705 1.272-3.9052-1.2372.0494-2.7237.8222-3.6062 1.848-.7052.813-1.3934 2.274-1.2173 3.6844 1.3813.1072 2.7027-.5884 3.5515-1.6272z" />
+                    </svg>
+                    Mac
+                </a>
+                <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="platform-btn">
+                    <svg class="platform-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M17.525 10.158c-.378-1.1-1.066-2.067-1.986-2.783L17.2 5.021a.488.488 0 0 0-.691-.69l-1.679 1.678c-1.693-.761-3.605-.761-5.298 0L7.854 4.331a.488.488 0 0 0-.69.691l1.66 1.66c-.927.718-1.618 1.69-1.996 2.793H6.42a.488.488 0 1 0 0 .976h.154c-.035.318-.053.64-.053.962 0 .332.019.664.056.99H6.42a.488.488 0 1 0 0 .976h.412c.381 1.114 1.077 2.094 2.013 2.815l-1.683 1.684a.488.488 0 0 0 .69.69l1.698-1.698c1.672.748 3.555.748 5.227 0l1.693 1.693a.488.488 0 1 0 .69-.691l-1.673-1.673c.928-.718 1.618-1.69 1.996-2.793h.412a.488.488 0 0 0 0-.976h-.154c.035-.318.053-.64.053-.962 0-.332-.019-.664-.056-.99h.157a.488.488 0 0 0 0-.976h-.412zm-7.618 1.967a1.071 1.071 0 1 1 0-2.143 1.071 1.071 0 0 1 0 2.143zm4.516 0a1.071 1.071 0 1 1 0-2.143 1.071 1.071 0 0 1 0 2.143z" />
+                    </svg>
+                    Android
+                </a>
+                <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="platform-btn">
+                    <svg class="platform-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.951-1.801" />
+                    </svg>
+                    PC Windows
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 4: Promo -->
+    <section id="promo">
+        <div class="container">
+            <div class="promo-banner">
+                <h2>Специальное предложение</h2>
+                <p>Бесплатной версии нет, но есть честный вариант: попробуйте наш впн с белым списком на 3 дня всего за
+                    10 рублей.</p>
+                <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="btn">Получить за 10 рублей</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 5: Pricing -->
+    <section id="pricing">
+        <div class="container">
+            <h2>Тарифы</h2>
+            <p class="section-subtitle">Всё устроено коротко: выбираете тариф — оплачиваете — получаете ключ. Без
+                автосписаний.</p>
+
+            <div class="pricing-grid">
+                <!-- 1 Month -->
+                <div class="glass-card pricing-card">
+                    <div class="pricing-period">1 месяц</div>
+                    <div class="pricing-price">349 <span>₽</span></div>
+                    <div class="pricing-total">Итого: 349 ₽</div>
+                    <ul class="feature-list" style="text-align: left; margin-bottom: 30px;">
+                        <li>Для 1 устройства</li>
+                        <li>Безлимитный трафик</li>
+                        <li>Никаких логов</li>
+                    </ul>
+                    <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="btn btn-outline">Оплатить 349 ₽</a>
+                </div>
+
+                <!-- 1 Year -->
+                <div class="glass-card pricing-card pricing-popular">
+                    <div class="badge-popular">Выгодно</div>
+                    <div class="pricing-period">1 год</div>
+                    <div class="badge-discount">-50% скидка</div>
+                    <div class="pricing-price" style="margin-top: 15px;">175 <span>₽ / мес</span></div>
+                    <div class="pricing-total">Итого: 2100 ₽ за 12 месяцев</div>
+                    <ul class="feature-list" style="text-align: left; margin-bottom: 30px;">
+                        <li>Для любых платформ</li>
+                        <li>Выделенный канал</li>
+                        <li>Максимальная экономия</li>
+                    </ul>
+                    <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="btn">Оплатить 2100 ₽</a>
+                </div>
+
+                <!-- 3 Months -->
+                <div class="glass-card pricing-card">
+                    <div class="pricing-period">3 месяца</div>
+                    <div class="badge-discount">-25% скидка</div>
+                    <div class="pricing-price" style="margin-top: 15px;">260 <span>₽ / мес</span></div>
+                    <div class="pricing-total">Итого: 780 ₽ за 3 месяца</div>
+                    <ul class="feature-list" style="text-align: left; margin-bottom: 30px;">
+                        <li>Быстрый старт по ключу</li>
+                        <li>Защищенное соединение</li>
+                        <li>Гарантия качества</li>
+                    </ul>
+                    <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="btn btn-outline">Оплатить 780 ₽</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantees -->
+    <section id="guarantee" style="background-color: rgba(255,255,255,0.01);">
+        <div class="container">
+            <div class="glass-card guarantee-block">
+                <span class="shield-icon">💯</span>
+                <h2 style="font-size: 28px;">Железобетонная гарантия</h2>
+                <p style="color: var(--text-secondary); font-size: 18px; margin-bottom: 25px;">
+                    Мы уверены в качестве. Если вас не устроит скорость или стабильность соединения — <b>мы вернем
+                        деньги в полном объеме</b>. Никаких сложных процедур, просто напишите в поддержку.
+                </p>
+                <a href="https://tuvp1.ru/5Sg5nF?sub1=whtvpn" class="btn">Скачать VPN</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews">
+        <div class="container">
+            <h2>Отзывы пользователей</h2>
+            <p class="section-subtitle">Те, кто хочет купить VPN с белыми списками, уже устали от бесплатных решений.
+                Почитайте, что они говорят о нас.</p>
+
+            <div class="reviews-grid">
+                <div class="glass-card review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Наконец-то нашел ВПН который обходит белый список без танцев с бубном.
+                        Получил ключ, вставил в happ, и всё работает. Никаких зависаний на ютубе и блоках. Рекомендую!"
+                    </p>
+                    <p class="review-author">— Михаил С.</p>
+                </div>
+                <div class="glass-card review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Искал впн с белым списком для работы. Раньше использовал бесплатные, но
+                        скорость резалась. Тут плачу 175 в месяц и забыл про проблемы с доступом. Стоит каждого рубля."
+                    </p>
+                    <p class="review-author">— Алексей В.</p>
+                </div>
+                <div class="glass-card review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Всё прозрачно. Взял на 3 дня за 10 рублей, проверил скорость. Работает лучше
+                        многих распиаренных в сторах. Рад, что наткнулся на этот сервис."</p>
+                    <p class="review-author">— Дмитрий К.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container faq-container">
+            <h2>Частые вопросы</h2>
+
+            <div class="glass-card faq-item">
+                <div class="faq-question">Чем вы отличаетесь от бесплатных VPN?</div>
+                <div class="faq-answer">
+                    Бесплатные сервисы нестабильны, поддержки у них нет, а монетизируются они нередко за счёт данных
+                    пользователей. Мы работаем по платной модели — это значит нормальная инфраструктура, поддержка и
+                    защищённое соединение без посредников.
+                </div>
+            </div>
+
+            <div class="glass-card faq-item">
+                <div class="faq-question">Почему вас нет в Play Market?</div>
+                <div class="faq-answer">
+                    Осознанное решение. Прямой доступ — это актуальная версия без задержек модерации, без зависимости от
+                    правил платформы и без шанса случайно скачать поддельное приложение.
+                </div>
+            </div>
+
+            <div class="glass-card faq-item">
+                <div class="faq-question">Что будет после пробного периода?</div>
+                <div class="faq-answer">
+                    Сможете перейти на основной тариф. Автоматических списаний без вашего ведома нет — всё решаете сами.
+                </div>
+            </div>
+
+            <div class="glass-card faq-item">
+                <div class="faq-question">Этот сервис работает как белые списки интернета впн?</div>
+                <div class="faq-answer">
+                    Да, это именно впн для обхода белого списка. Он использует протоколы, работающие в текущих условиях,
+                    обеспечивая стабильный круглосуточный доступ к необходимым ресурсам через ключи Happ.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <a href="#" class="footer-logo">WHT<span>VPN</span></a>
+            <p>&copy; 2026 ВПН для белых списков. Все права защищены.</p>
+            <div style="margin-top: 15px;">
+                <a href="#hero" style="color: var(--text-secondary); text-decoration: none; margin: 0 10px;">Главная</a>
+                <a href="#features"
+                    style="color: var(--text-secondary); text-decoration: none; margin: 0 10px;">Особенности</a>
+                <a href="#pricing"
+                    style="color: var(--text-secondary); text-decoration: none; margin: 0 10px;">Тарифы</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
